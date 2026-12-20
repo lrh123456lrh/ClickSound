@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">点击音效</string>
+    <string name="hello_world">Hello, World!</string>
+    <string name="accessibility_service_label">点击音效</string>
+    <string name="accessibility_service_summary">点击屏幕时播放自定义音效</string>
+    <string name="accessibility_service_description">开启后，点击系统界面或应用中的按钮时会播放音效。本服务只监听点击事件，不读取屏幕内容。游戏画面、部分 WebView 等可能无法触发。</string>
+    <string name="正在检查无障碍服务">正在检查无障碍服务...</string>
+    <string name="打开无障碍设置">打开无障碍设置</string>
+    <string name="已导入音效">已导入音效</string>
+    <string name="导入音效_wav_mp3">导入音效（WAV / MP3）</string>
+    <string name="随机播放_关闭则固定播放选中音效">随机播放（关闭则固定播放选中音效）</string>
+    <string name="音量">音量</string>
+    <string name="无障碍服务_检查中">无障碍服务：检查中...</string>
+    <string name="打开无障碍设置_1">打开无障碍设置</string>
+    <string name="启用点击音效">启用点击音效</string>
+    <string name="已导入音效_1">已导入音效</string>
+    <string name="音量_1">音量</string>
+    <string name="无障碍服务_检查中_1">无障碍服务：检查中...</string>
+    <string name="导入音效_wav_mp3_1">导入音效（WAV / MP3）</string>
+    <string name="随机播放_关闭则固定播放选中音效_1">随机播放（关闭则固定播放选中音效）</string>
+    <string name="音效重叠_连点时多个音效叠加">音效重叠（连点时多个音效叠加）</string>
+    <string name="启用点击音效_1">启用点击音效</string>
+    <string name="打开无障碍设置_2">打开无障碍设置</string>
+</resources>
